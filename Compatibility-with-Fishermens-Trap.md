@@ -7,7 +7,7 @@ First you have to determine which items count as a bait. This is done by adding 
 In order to associate the bait with the items it should catch, you have to add a loot table. Inside the loot table you can add all items that are possible to be caught with a weight that determines common it is for the item to be caught. 
 Note that it is untested whether or not conditions and functions in the loot table work with the fishing system. 
 It is important that this loot table has the same name as the bait item. So if your bait should be a Diamond your loot table would be called `diamond.json`.
-This file is located in `data/fishermens_trap/loot_tables/[bait_namespace]/`. Here it's important that `[bait_namespace]` is the mod id of the mod your bait item belongs to. If it is a vanilla bait, the mod id is simply `minecraft`.
+This file is located in `data/fishermens_trap/loot_tables/gameplay/fishtrap_fishing[bait_namespace]/`. Here it's important that `[bait_namespace]` is the mod id of the mod your bait item belongs to. If it is a vanilla bait, the mod id is simply `minecraft`.
 
 # Step 3: Jei integration
 Fishermens Trap has built in jei integration. If you want your items to be shown in jei as well then you have to add your output items to another tag.
