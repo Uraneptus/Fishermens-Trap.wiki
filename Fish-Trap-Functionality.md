@@ -1,5 +1,5 @@
 # When and where does the Trap catch anything?
-- Only in Biomes of the `minecraft:is_water` tag
+- Only in Biomes of the `forge:is_water` tag
 - Only if Block is surrounded by Water
 - Only if Block is Waterlogged
 
