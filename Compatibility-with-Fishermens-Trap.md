@@ -13,3 +13,9 @@ This file is located in `data/fishermens_trap/loot_tables/gameplay/fishtrap_fish
 Fishermens Trap has built in jei integration. If you want your items to be shown in jei as well then you have to add your output items to another tag.
 This tag should be located here: `data/fishermens_trap/tags/items/jei_display_results/[bait_namespace]/bait_name.json`. 
 For `[bait_namespace]` and for the json files apply the same rules as for the loot table. Inside this tag you have to add all items that could be results for the corresponding bait. 
+
+# Example Pack
+Here you can find an example datapack that you can use as reference. It also includes an example for how mod compat should work. For any further questions please join our [discord](https://discord.gg/3EjQQWKaTF).  
+
+
+[Download Example Pack](https://github.com/Uraneptus/Fishermens-Trap/files/13479570/fishermens_trap_example_pack.zip)
