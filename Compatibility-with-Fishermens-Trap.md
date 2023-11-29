@@ -18,4 +18,4 @@ For `[bait_namespace]` and for the json files apply the same rules as for the lo
 Here you can find an example datapack that you can use as reference. It also includes an example for how mod compat should work. For any further questions please join our [discord](https://discord.gg/3EjQQWKaTF).  
 
 
-[Download Example Pack](https://github.com/Uraneptus/Fishermens-Trap/files/13479570/fishermens_trap_example_pack.zip)
+[Download Example Pack](https://github.com/Uraneptus/Fishermens-Trap/files/13504590/fishermens_trap_example_pack.zip)
